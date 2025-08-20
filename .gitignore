@@ -1,0 +1,19 @@
+# 忽略虚拟环境文件夹
+venv/
+.FaceRecognition/
+
+# 忽略模型文件
+models/
+*.pt
+*.pth
+*.onnx
+
+# 忽略Python缓存
+__pycache__/
+*.pyc
+
+# 忽略日志文件
+*.log
+
+# 忽略数据集（如大图片）
+data/
